@@ -12,3 +12,13 @@ Each version has 12 sets of questions on topics such as verb tenses, conditional
 | Challenge | [Challenge questions](L1/grammar_check_hard.pdf) | [Challenge answer key](L1/grammar_check_hard_answers.pdf) |
 
 For speaking practice, the [conversation prompts](L1/QA.docx) cover school life in Beijing and Toronto, hobbies and follow-up questions.
+
+## Lesson 2 · Present simple and present continuous（一般现在时与现在进行时）
+
+What's the difference between *I live in Toronto* and *I'm living in Toronto*? Work through Units 1–4 to practise talking about habits, things happening now and temporary situations. Keep the spelling sheet handy for forms like *making* and *running*.
+
+[Lesson slides (PDF)](L2/L2_U1-4_present_tenses.pdf) · [Spelling guide for -ing forms (PDF)](L2/ing_conversion.pdf)
+
+## Course book
+
+When a slide gives a unit or exercise number, use it to find the matching exercise in Raymond Murphy's [English Grammar in Use (PDF)](books/English%20Grammar%20in%20Use%20Book%20with%20Answers%20%28Raymond%20Murphy%29.pdf).

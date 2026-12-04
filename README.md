@@ -19,6 +19,12 @@ What's the difference between *I live in Toronto* and *I'm living in Toronto*? W
 
 [Lesson slides (PDF)](L2/L2_U1-4_present_tenses.pdf) · [Spelling guide for -ing forms (PDF)](L2/ing_conversion.pdf)
 
+## Lesson 3 · Past simple and past continuous（一般过去时与过去进行时）
+
+Units 4–6 begin with state verbs such as *know* and *like*, then move on to telling a story in the past. In *I was walking home when it started to rain*, which action was already in progress? Try the exercises before turning to the answer slides.
+
+[Lesson slides (PDF)](L3/L3_U4-6_present_and_past_tenses.pdf)
+
 ## Course book
 
 When a slide gives a unit or exercise number, use it to find the matching exercise in Raymond Murphy's [English Grammar in Use (PDF)](books/English%20Grammar%20in%20Use%20Book%20with%20Answers%20%28Raymond%20Murphy%29.pdf).

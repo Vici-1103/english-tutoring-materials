@@ -31,6 +31,12 @@ Units 6–7 pick up where the last lesson left off. After a review of the past c
 
 [Lesson slides (PDF)](L4/L4_U6-7_语法规则版.pdf) · [Irregular verb chart (PNG)](L4/Irregular%20Verbs.png)
 
+## Lesson 5 · Present perfect continuous and simple（现在完成进行时与现在完成时）
+
+After a short Unit 7 homework review, work through Units 9–10. Watch Jeremy Clarkson test a tiny car, then interview him for a live report. After Matt Cutts’s TED Talk, give a one-minute update on your own 30-day challenge. The slides include YouTube links and suggested viewing times. Keep the book open at pages 19 and 21 for the exercises.
+
+[Lesson slides (PDF)](L5/L5_U9-10_present_perfect_continuous.pdf)
+
 ## Course book
 
 When a slide gives a unit or exercise number, use it to find the matching exercise in Raymond Murphy's [English Grammar in Use (PDF)](books/English%20Grammar%20in%20Use%20Book%20with%20Answers%20%28Raymond%20Murphy%29.pdf).
